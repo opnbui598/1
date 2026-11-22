@@ -1158,8 +1158,8 @@ Image component sizes
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
 
        164          0          0          0          0       2622   gpio.o
-       150          0          0          0          0       3466   main.o
-        64         26        236          0       1536        792   startup_stm32f103xb.o
+       150          0          0          0          0       3454   main.o
+        64         26        236          0       1536        780   startup_stm32f103xb.o
        188          0          0          8          4       5755   stm32f1xx_hal.o
        196          0          0          0          0       8410   stm32f1xx_hal_cortex.o
        574         22          0          0          0       4752   stm32f1xx_hal_gpio.o
@@ -1169,7 +1169,7 @@ Image component sizes
          2          0         16          4          0       1574   system_stm32f1xx.o
 
     ----------------------------------------------------------------------
-      2934         48        302         12       1548      38093   Object Totals
+      2934         48        302         12       1548      38069   Object Totals
          0          0         32          0          0          0   (incl. Generated)
         38          0          0          0          8          0   (incl. Padding)
 
@@ -1218,8 +1218,8 @@ Image component sizes
 
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
 
-      3258         64        302         12       1644      38477   Grand Totals
-      3258         64        302         12       1644      38477   ELF Image Totals
+      3258         64        302         12       1644      38453   Grand Totals
+      3258         64        302         12       1644      38453   ELF Image Totals
       3258         64        302         12          0          0   ROM Totals
 
 ==============================================================================
