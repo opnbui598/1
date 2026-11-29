@@ -1,0 +1,2 @@
+“GPIO_EXRIKEY”为第一项作业，“PWM”为第二项作业，“ADC”为第三项作业
+PSC=71, LED的ARR=4999，舵机的ARR=19999,CCR=500+angle*2000/180
