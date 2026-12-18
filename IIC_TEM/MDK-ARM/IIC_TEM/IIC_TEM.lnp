@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"iic_tem\startup_stm32f103xb.o"
+"iic_tem\main.o"
+"iic_tem\gpio.o"
+"iic_tem\i2c.o"
+"iic_tem\usart.o"
+"iic_tem\stm32f1xx_it.o"
+"iic_tem\stm32f1xx_hal_msp.o"
+"iic_tem\stm32f1xx_hal_gpio_ex.o"
+"iic_tem\stm32f1xx_hal_i2c.o"
+"iic_tem\stm32f1xx_hal.o"
+"iic_tem\stm32f1xx_hal_rcc.o"
+"iic_tem\stm32f1xx_hal_rcc_ex.o"
+"iic_tem\stm32f1xx_hal_gpio.o"
+"iic_tem\stm32f1xx_hal_dma.o"
+"iic_tem\stm32f1xx_hal_cortex.o"
+"iic_tem\stm32f1xx_hal_pwr.o"
+"iic_tem\stm32f1xx_hal_flash.o"
+"iic_tem\stm32f1xx_hal_flash_ex.o"
+"iic_tem\stm32f1xx_hal_exti.o"
+"iic_tem\stm32f1xx_hal_uart.o"
+"iic_tem\system_stm32f1xx.o"
+--strict --scatter "IIC_TEM\IIC_TEM.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "IIC_TEM.map" -o IIC_TEM\IIC_TEM.axf
