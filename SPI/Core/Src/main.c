@@ -95,7 +95,7 @@ static void W25_Save(uint8_t *data, uint16_t len)
 
 static uint16_t W25_Load(uint8_t *data)
 {
-  uint8_t rd[4] = {0x03, 0x00, 0x00, 0x00};   /* ??? */
+  uint8_t rd[4] = {0x03, 0x00, 0x00, 0x00};
   uint8_t hdr[2];
   uint16_t len;
 
